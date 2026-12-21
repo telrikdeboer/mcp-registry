@@ -1,0 +1,18 @@
+name: blockwerk
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: engineering
+  tags:
+    - engineering
+    - simulation
+    - control-systems
+    - remote
+about:
+  title: BlockWerk
+  description: Build, run and analyse block-diagram simulations of dynamic systems and control loops (PID, Bode, FFT, parameter optimisation, C++/Rust code export). Free, no account or API key needed.
+  icon: https://blockwerk.tech/pwa-512x512.png
+remote:
+  transport_type: streamable-http
+  url: https://blockwerk-mcp-worker.blockwerk.workers.dev/
